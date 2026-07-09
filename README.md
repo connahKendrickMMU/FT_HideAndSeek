@@ -22,7 +22,7 @@ I have made a separate Blueprint for the AI in Top Down->Blueprints->BP_TopDownA
 You will notice that both AI and Player are actually driven by the same script! This is because the character script handles movement, and the input comes from the IMC or an AI controller. So only minor changes were made to have an AI take control. This is overall good coding practice; you see it in how [easy modders can take control of enemies in games.](https://www.youtube.com/watch?v=8yCiUW1v58Q)
 
 # Challenges
-Tes your might
+Test your might
 
 ## Easy
 * Play around with some of the different AI logic I have put into the **StalkerAIController (header file)**, by changing the bIsStalkingPlayer bool
